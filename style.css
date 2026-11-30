@@ -1,0 +1,15 @@
+:root{--bg:#07080c;--fg:#f2efe9;--accent:#c6ff3d}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 12px;gap:18px}
+.stage{position:relative;line-height:0;border-radius:14px;overflow:hidden;box-shadow:0 0 60px rgba(198,255,61,.08)}
+canvas{display:block;cursor:pointer}
+.scan{position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,.10) 0 1px,transparent 1px 4px)}
+h1{font-size:clamp(2rem,7vw,3.2rem);letter-spacing:.04em;font-weight:800}
+.hint{font-size:.8rem;opacity:.45;letter-spacing:.12em;text-transform:uppercase}
+
+#gate{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:10;transition:opacity .8s}
+#gate.hide{opacity:0;pointer-events:none}
+#enter{background:none;border:1px solid var(--accent);color:var(--accent);padding:14px 28px;border-radius:40px;font-size:1rem;letter-spacing:.12em;text-transform:uppercase}
+#mute{position:fixed;top:14px;right:14px;z-index:5;background:rgba(255,255,255,.08);border:0;border-radius:50%;width:40px;height:40px;font-size:1.1rem}
